@@ -1,17 +1,27 @@
-# React + Vite
+# greyscientific_labs_task
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+![alt text](image.png)
 
-Currently, two official plugins are available:
+Assignment Requirements
+1.Product List Display
+2.Display products in List View (table) and Card View (grid).
+3.Provide a toggle option to switch between the two views.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Search Functionality
+1.Search products by product name in real time.
+2.Implement debounce of 500 milliseconds.
 
-## React Compiler
+Add and Edit Product
+1.Create a form with the following fields:
+2.Name (required), Price (number, required), Category (required), Stock (number), Description (optional).
+3.Implement basic form validation with error messages.
+4.Product data should be stored and updated in memory only (no backend required).
 
-The React Compiler is currently not compatible with SWC. See [this issue](https://github.com/vitejs/vite-plugin-react/issues/428) for tracking the progress.
+Pagination
+1.Implement pagination for the product list.
+2.Refer to the attached reference files for guidance.
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# grey_scientific_-labs_task
+Technical Notes
+1.Use HTML, CSS, JavaScript, or a frontend framework (React preferred).
+2.No backend or API integration is required.
+3.UI should be responsive and user friendly.
